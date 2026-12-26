@@ -1,0 +1,45 @@
+# Online Python compiler (interpreter)
+# Write and run Python online using this editor.
+
+print("Also try Visualize to understand code.")
+# 1. Check whether a number is even or odd
+num1 = int(input("1. Enter a number to check even/odd: "))
+if num1 % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+
+# 2. Check whether a number is positive, negative, or zero
+num2 = float(input("\n2. Enter a number to check positive/negative/zero: "))
+if num2 > 0:
+    print("Positive")
+elif num2 < 0:
+    print("Negative")
+else:
+    print("Zero")
+
+# 3. Check whether a given year is a leap year
+year = int(input("\n3. Enter a year: "))
+if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):
+    print(f"{year} is a leap year")
+else:
+    print(f"{year} is not a leap year")
+
+# 4. Sum of natural numbers from 1 to n (e.g., 1 to 8)
+n = int(input("\n4. Enter a number (like 8) to find the sum from 1 to n: "))
+total = 0
+for i in range(1, n + 1):
+    total += i
+print(f"Sum from 1 to {n} is: {total}")
+
+# 5. Factorial of a number using a for loop
+fact_num = int(input("\n5. Enter a number to find its factorial: "))
+factorial = 1
+for i in range(1, fact_num + 1):
+    factorial *= i
+print(f"Factorial of {fact_num} is: {factorial}")
+
+# 6. Print numbers from 50 to 1 in reverse order
+print("\n6. Numbers from 50 to 1 in reverse:")
+for i in range(50, 0, -1):
+    print(i, end=" ") 
